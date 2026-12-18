@@ -1,10 +1,10 @@
 {
-  "latest_version": "1.0.10",
+  "latest_version": "1.2.0",
   "release_url": "https://github.com/cparfait/lmustatsviewer/releases/latest",
   "download_url": "https://github.com/cparfait/lmustatsviewer/releases/latest",
   "changelog": {
-    "1.0.10": {
-      "date": "2026-12-04",
+    "1.2.0": {
+      "date": "2026-12-18",
       "notes": [
         "New application: LMU Stats Viewer has been completely rebuilt",
         "Download and run the new installer from the GitHub page",
